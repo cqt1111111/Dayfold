@@ -65,8 +65,8 @@ I need to remember my passport tomorrow morning, and I want one more episode.
 Possible result:
 
 - `close_now`: put the passport in the bag
-- `tomorrow`: prepare the presentation
-- `let_go`: group chat and another episode
+- `tomorrow`: prepare the presentation; reply to the group chat
+- `let_go`: another episode
 
 The result is intentionally small. Dayfold is not trying to optimize the user's night; it is trying to reduce the number of open loops they carry into rest.
 
@@ -188,9 +188,10 @@ USE_MOCK_LLM=false
 LLM_API_KEY=your_server_side_key
 LLM_BASE_URL=https://generativelanguage.googleapis.com/v1beta/openai
 LLM_MODEL=gemini-3.1-flash-lite
+LLM_REASONING_EFFORT=low
 DATABASE_URL=sqlite:///./dayfold.db
 FRONTEND_ORIGIN=http://127.0.0.1:5173
-LLM_TIMEOUT_SECONDS=10
+LLM_TIMEOUT_SECONDS=20
 ```
 
 Frontend `.env`:
